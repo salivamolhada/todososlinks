@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Projetos</title>
+    <style>
+        /* CSS para estilizar a página */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: #1c1e21;
+            font-size: 2.5rem;
+        }
+
+        /* O sistema de "colunas" (grid) */
+        .grid-container {
+            display: grid;
+            /* Cria colunas responsivas:
+              - Em telas pequenas, 1 coluna (minmax(300px, 1fr))
+              - Em telas maiores, ele tenta criar colunas de 300px
+            */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px; /* Espaço entre os cards */
+        }
+
+        /* Estilo de cada link ("card") */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 24px;
+            text-decoration: none;
+            color: #0d6efd; /* Cor principal do link */
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px); /* Efeito de "levantar" */
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+            color: #0a58ca; /* Cor do link ao passar o mouse */
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .card-url {
+            font-size: 0.85rem;
+            color: #6c757d;
+            word-break: break-all; /* Garante que a URL não quebre o layout */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Meu Portfólio de Links</h1>
+        </header>
+
+        <main class="grid-container">
+
+            <a href="https://salivamolhada.github.io/Transportadora/index.html" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Projeto Transportadora</div>
+                <div class="card-url">.../Transportadora/index.html</div>
+            </a>
+
+            <a href="https://salivamolhada.github.io/magianegra/" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Projeto Magia Negra</div>
+                <div class="card-url">.../magianegra/</div>
+            </a>
+
+            <a href="https://salivamolhada.github.io/pizzaria/" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Projeto Pizzaria</div>
+                <div class="card-url">.../pizzaria/</div>
+            </a>
+
+            <a href="https://salivamolhada.github.io/trabalhoescolar/" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Trabalho Escolar</div>
+                <div class="card-url">.../trabalhoescolar/</div>
+            </a>
+
+            <a href="https://salivamolhada.github.io/serieb/index.html" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Projeto Série B</div>
+                <div class="card-url">.../serieb/index.html</div>
+            </a>
+
+            <a href="https://salivamolhada.github.io/ESTADO/index" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Projeto Estado</div>
+                <div class="card-url">.../ESTADO/index</div>
+            </a>
+
+            <a href="https://www.figma.com/design/08KI4kg3FVhXZFOjnCKBPi/Sem-t%C3%ADtulo?node-id=0-1&p=f&t=ZBpwcKjhaeoGsK0B-0" class="card" target="_blank" rel="noopener noreferrer">
+                <div class="card-title">Design no Figma (Sem Título)</div>
+                <div class="card-url">figma.com/.../Sem-título</div>
+            </a>
+
+        </main>
+    </div>
+
+</body>
+</html>
